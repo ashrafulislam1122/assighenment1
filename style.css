@@ -1,0 +1,298 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 80px;
+
+}
+
+
+.logo{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+
+nav ul{
+
+    display:flex;
+
+    gap:30px;
+
+    list-style:none;
+
+}
+
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:black;
+
+}
+
+
+nav button{
+
+    padding:10px 20px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+}
+
+
+.hero{
+
+    height:500px;
+
+    background-image:
+    linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)
+    ),
+    url("./assets/images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+
+.hero-content{
+
+    color:white;
+
+    max-width:700px;
+
+}
+
+
+.hero h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+
+.hero em{
+
+    font-style:italic;
+
+}
+
+
+.hero p{
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+}
+.speakers{
+
+    padding:80px;
+
+    text-align:center;
+
+}
+
+
+.speakers h2{
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+
+.speaker-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.speaker-card{
+
+    padding:25px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+
+.speaker-card img{
+
+    width: 300px;
+    height: 200px;
+
+    border: radius 12px;
+
+    object-fit:cover;
+
+}
+
+
+
+.speaker-card span{
+
+    display:block;
+
+    margin:15px 0;
+
+    color:#2563eb;
+
+}
+
+
+.speaker-card h3{
+
+    margin-bottom:10px;
+
+}
+.hero{
+    background-image: url("../assets/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero button{
+    background-color: #6366F1;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.pricing{
+    text-align: center;
+    padding: 80px 100px;
+}
+
+.pricing-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card{
+    width: 300px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+}
+
+.card ul{
+    list-style: disc;
+    padding: 20px;
+}
+
+.card ul li{
+    margin: 10px 0;
+}
+
+.card button{
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.pro{
+    background: #1e293b;
+    color: white;
+}
+.sponsors{
+    text-align: center;
+    padding: 80px 100px;
+}
+
+.sponsor-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.sponsor-card{
+    width: 180px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    font-weight: bold;
+}
+footer{
+    background: #111827;
+    color: white;
+    padding: 40px 80px;
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-icons img{
+    width: 28px;
+    margin-left: 15px;
+}
+
+footer hr{
+    margin: 20px 0;
+}
+
+footer p{
+    text-align: center;
+}
